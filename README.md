@@ -8,7 +8,7 @@ https://colab.research.google.com/drive/10HgYTSRrKmzMl5SCLJmzOqH-QseKGxdI
 
 **Project by:** Syed Sameena Tasleem  
 **Organization:** eSetu Solutions Pvt. Ltd.  
-**Status:** Preliminary Analysis – DRAFT
+
 
 ## 1. Project Overview
 
