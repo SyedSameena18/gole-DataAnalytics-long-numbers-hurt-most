@@ -46,6 +46,8 @@ OCR results were reviewed and audited. Measurements and number counts are prelim
 
 ## 5. Preliminary Findings
 
+## 5. Preliminary Findings
+
 The analysis produced 26 measurement records across six document domains. These records are not 26 independent documents, as some represent multiple pages from the same source PDF.
 
 | Domain | Measurement Records | Average Numeric Area (%) | Long-Number Occurrences |
@@ -59,16 +61,14 @@ The analysis produced 26 measurement records across six document domains. These 
 
 ### Recommended Domains for Initial Gole Testing
 
-Electricity bills: First priority, with six verified long-number occurrences across limited reviewed pages.
-
-GST invoices: Second priority, with financial identifiers and one verified long-number occurrence.
-
-Bank statements: Useful as a synthetic stress-test case. The 30 occurrences come from one synthetic statement whose source URL is unverified.
-
+1. **Electricity bills:** First priority, with six verified long-number occurrences across limited reviewed pages.
+2. **GST invoices:** Second priority, with one verified long-number occurrence in the available template.
+3. **Bank statements:** Useful as a synthetic stress-test case. The 30 occurrences come from one synthetic statement whose source URL is unverified.
 
 These findings are preliminary. Numeric area measures visual space occupied by numbers, not actual reading difficulty or error rates. The sample is limited and does not meet the target of 30 distinct qualifying public samples.
 
-See the `docs/` folder for the ranking chart, CSV and recommendation report.
+See the `data/` and `docs/` folders for the detailed results, ranking chart and final report.
+
 
 ## 6. Dataset Sources
 
