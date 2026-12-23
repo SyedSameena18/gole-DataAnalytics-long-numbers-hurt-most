@@ -94,3 +94,7 @@ Publicly accessible sample documents and templates were collected from:
 ## 7. Repository Structure
 
 - `data/` – sample inventory
+- `docs/` – final report, ranking chart and recommendation
+- `Gole_LongNumbers_Document_Analysis.ipynb` – Google Colab notebook
+- `README.md` – project documentation
+- `LICENSE` – MIT License for original project code
