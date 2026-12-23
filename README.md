@@ -43,7 +43,6 @@ Long numbers are defined as numeric sequences containing more than 10 digits.
 
 OCR results were reviewed and audited. Measurements and number counts are preliminary and subject to further visual verification.
 
-## 5. Preliminary Findings
 
 ## 5. Preliminary Findings
 
