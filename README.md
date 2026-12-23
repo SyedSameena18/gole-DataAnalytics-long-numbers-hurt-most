@@ -1,4 +1,8 @@
 # gole-DataAnalytics-long-numbers-hurt-most
+## Google Colab Notebook
+
+[Open the Gole Long Numbers Analysis Notebook](PASTE_YOUR_COLAB_NOTEBOOK_LINK)
+
 # Where Do Long Numbers Hurt Most?
 ### A Document Survey for the Gole Number System
 
