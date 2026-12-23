@@ -1,0 +1,38 @@
+Sample_ID,Domain,PDF_Page,Verified_Number,Number_Type,Digit_Count,Verification_Status
+ELECTRICITY_6,Electricity,6,100127294763,Bill number,12,Verified from pasted OCR text
+ELECTRICITY_6,Electricity,6,100727227589,Payment reference,12,Verified from pasted OCR text
+ELECTRICITY_13,Electricity,13,100027369646,Bill number,12,Verified from pasted OCR text
+ELECTRICITY_13,Electricity,13,109246163651,Payment reference,12,Verified from pasted OCR text
+ELECTRICITY_16,Electricity,16,1100097063309,Bill number,13,Verified from pasted OCR text
+ELECTRICITY_16,Electricity,16,100246169651,Payment reference,12,Verified from pasted OCR text
+GST_BASIC,GST Invoice,1,50200012345678,Bank account number,14,Verified from pasted OCR text
+BANK_1,Bank Statement,1,571413382500,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,134988787623,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,538612331269,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,624781772747,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,942710785018,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,292217955453,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,71882278165,Transaction reference,11,Verified from pasted OCR text
+BANK_1,Bank Statement,1,647212828626,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,18710215769,Transaction reference,11,Verified from pasted OCR text
+BANK_1,Bank Statement,1,479304229131,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,371204788661,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,463425194924,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,259683775608,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,67425498004,Transaction reference,11,Verified from pasted OCR text
+BANK_1,Bank Statement,1,219703375321,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,874721179690,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,404316817388,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,296033862238,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,511280248841,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,169287593116,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,223240731981,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,888270266814,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,868059830009,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,499822822187,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,501366844216,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,851540025674,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,1,848113166628,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,2,536655838122,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,2,795467281131,Transaction reference,12,Verified from pasted OCR text
+BANK_1,Bank Statement,2,399904917707,Transaction reference,12,Verified from pasted OCR text

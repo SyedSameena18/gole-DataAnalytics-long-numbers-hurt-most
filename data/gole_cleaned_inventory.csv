@@ -1,0 +1,23 @@
+Domain,Sample,Status,Source file,Sample_ID,Source_Title,PDF_File,PDF_Page,Source_URL,Collection_Status,Measurement_Status,Include_in_30_sample_count
+Electricity,Page 1 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 2 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 4 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 6 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 9 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 11 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 12 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 13 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 16 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+Electricity,Page 17 - Electricity bill,Candidate,billelectricity.pdf,,,,,https://dpsru.edu.in/wp-content/uploads/2022/12/7.1.2_2.pdf,,,
+GST invoice,Kyndryl invoice,Candidate,GST_Invoice_Kyndryl.pdf,,,,,https://www.kyndryl.com/content/dam/kyndrylprogram/corporate/invoice-samples/india-qr-coded-invoice-layout-samples.pdf,,,
+GST invoice,Kyndryl credit note,Candidate,GST_Invoice_Kyndryl.pdf,,,,,https://www.kyndryl.com/content/dam/kyndrylprogram/corporate/invoice-samples/india-qr-coded-invoice-layout-samples.pdf,,,
+GST invoice,Basic GST invoice,Verified sample,GST_Invoice_Basic.pdf,,,,,https://wealthview.co.in/wp-content/uploads/2026/08/Basic_GST_Invoice_Format.pdf,,,
+Railway,NCERT ticket,Verified sample,R001_NCERT.pdf,,,,,https://www.ncert.nic.in/cncl/resources/worksheets/english_cncl/numeracy/worksheet_99.pdf,,,
+Railway,NCERT ticket,Verified sample,R002_NCERT.pdf,,,,,https://www.ncert.nic.in/cncl/resources/concise_primer/from_states/arunachal_pradesh/ullas_english.pdf,,,
+Railway,KV ticket image,Verified sample,R004_KV.pdf,,,,,https://cdnbbsr.s3waas.gov.in/s3kv03f69717dc2e4bfded60bab3aab2d9/uploads/2024/05/2024053191.pdf,,,
+Bank statement,Fictional bank statement,Verified sample,sample-statement-india (1).pdf,,,,,SOURCE_URL_NOT_VERIFIED,,,
+Parcel label,India Post bag label,Verified sample,Parcel_Label.pdf,,,,,https://utilities.cept.gov.in/csi/CSI-SOP/Bag_Barcode_Generation_SOP_16092022.pdf,,,
+Hospital,OPD slip example,Candidate,Hospital_OPD_Sample.pdf,,,,,https://ehospital.tripura.gov.in/ehospitalsso/resources/pdf/Patient%20Registration%20UM.pdf,,,
+Electricity,,,,ELECTRICITY_ADANI_SAMPLE,Adani Electricity Sample Bill / Registration Format,Adani_Sample_Bill.pdf,1.0,https://www.deutsche.bank.in/dam/india/pdf/adani-electricity.pdf,Downloaded and inspected,Measured - 0.4743%,Candidate - registration format
+Electricity,,,,ELECTRICITY_BSES_SAMPLE,BSES Rajdhani Sample Bill / Registration Format,BSES_Sample_Bill.pdf,1.0,https://www.deutsche.bank.in/dam/india/pdf/bses-rajdhani.pdf,Downloaded and inspected,Measured - 0.1503%,Candidate - registration format
+Railway,Sample train reservation ticket - handbook,Candidate,Railway_Teachers_Handbook.pdf,RAILWAY_HANDBOOK_01,Teachers Handbook - Sample Train Reservation Ticket,Railway_Teachers_Handbook.pdf,53.0,https://pietsanskritinfl.com/wp-content/uploads/2022/01/Teachers_handbook-Reading.pdf,Public educational sample,OCR measured; visual verification pending,Candidate - qualification pending

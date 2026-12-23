@@ -1,0 +1,20 @@
+Sample_ID,Domain,Source_File,PDF_Pages,Pages_Measured,Numeric_Only_Area_Percent,DPI,Method
+ELECTRICITY_1,Electricity,billelectricity.pdf,1,1,1.6883,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_2,Electricity,billelectricity.pdf,2,1,1.8599,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_4,Electricity,billelectricity.pdf,4,1,2.4538,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_6,Electricity,billelectricity.pdf,6,1,1.1108,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_9,Electricity,billelectricity.pdf,9,1,1.9276,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_11,Electricity,billelectricity.pdf,11,1,1.435,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_12,Electricity,billelectricity.pdf,12,1,1.2711,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_13,Electricity,billelectricity.pdf,13,1,1.5468,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_16,Electricity,billelectricity.pdf,16,1,1.1745,200,Tesseract numeric-only OCR bounding boxes
+ELECTRICITY_17,Electricity,billelectricity.pdf,17,1,2.1914,200,Tesseract numeric-only OCR bounding boxes
+GST_BASIC,GST Invoice,GST_Invoice_Basic.pdf,1,1,0.9792,200,Tesseract numeric-only OCR bounding boxes
+GST_KYNDRYL_INVOICE,GST Invoice,GST_Invoice_Kyndryl.pdf,2;3,2,0.4291,200,Tesseract numeric-only OCR bounding boxes
+GST_KYNDRYL_CREDIT_NOTE,GST Invoice,GST_Invoice_Kyndryl.pdf,4;5,2,0.4412,200,Tesseract numeric-only OCR bounding boxes
+RAILWAY_NCERT_1,Railway,R001_NCERT.pdf,1,1,0.9266,200,Tesseract numeric-only OCR bounding boxes
+RAILWAY_NCERT_2,Railway,R002_NCERT.pdf,86,1,0.8771,200,Tesseract numeric-only OCR bounding boxes
+RAILWAY_KV,Railway,R004_KV.pdf,48,1,0.7354,200,Tesseract numeric-only OCR bounding boxes
+BANK_1,Bank Statement,sample-statement-india (1).pdf,1;2,2,3.5913,200,Tesseract numeric-only OCR bounding boxes
+PARCEL_1,Parcel Label,Parcel_Label.pdf,6,1,1.1289,200,Tesseract numeric-only OCR bounding boxes
+HOSPITAL_1,Hospital,Hospital_OPD_Sample.pdf,8,1,0.0058,200,Tesseract numeric-only OCR bounding boxes
