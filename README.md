@@ -46,7 +46,6 @@ OCR results were reviewed and audited. Measurements and number counts are prelim
 
 ## 5. Preliminary Findings
 
-## 5. Preliminary Findings
 
 The analysis produced 26 measurement records across six document domains. These records are not 26 independent documents, as some represent multiple pages from the same source PDF.
 
