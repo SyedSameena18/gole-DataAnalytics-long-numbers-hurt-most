@@ -61,7 +61,7 @@ The analysis produced 26 measurement records across six document domains. These 
 ### Recommended Domains for Initial Gole Testing
 
 1. **Electricity bills:** First priority, with six long-number occurrences identified in reviewed OCR text.
-2. **GST invoices:** Second priority, with one verified long-number occurrence in the available template.
+2. **GST invoices:** Second priority, with one long-number occurrence identified in the reviewed template.
 3. **Bank statements:** Useful as a synthetic stress-test case. The 30 occurrences come from one synthetic statement whose source URL is unverified.
 
 These findings are preliminary. Numeric area measures visual space occupied by numbers, not actual reading difficulty or error rates. The sample is limited and does not meet the target of 30 distinct qualifying public samples.
