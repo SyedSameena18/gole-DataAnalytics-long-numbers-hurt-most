@@ -60,7 +60,7 @@ The analysis produced 26 measurement records across six document domains. These 
 
 ### Recommended Domains for Initial Gole Testing
 
-1. **Electricity bills:** First priority, with six verified long-number occurrences across limited reviewed pages.
+1. **Electricity bills:** First priority, with six long-number occurrences identified in reviewed OCR text.
 2. **GST invoices:** Second priority, with one verified long-number occurrence in the available template.
 3. **Bank statements:** Useful as a synthetic stress-test case. The 30 occurrences come from one synthetic statement whose source URL is unverified.
 
