@@ -45,13 +45,29 @@ OCR results were reviewed and audited. Measurements and number counts are prelim
 
 ## 5. Preliminary Findings
 
-The initial analysis suggests that:
+## 5. Preliminary Findings
 
-1. Banking documents deserve further investigation.
-2. Electricity bills are a promising domain for additional testing.
-3. GST invoices are another potential testing domain.
+The analysis produced 26 measurement records across six document domains. These records are not 26 independent documents, as some represent multiple pages from the same source PDF.
 
-These are preliminary findings, not universal conclusions. The sample set contains repeated pages from some source documents and does not yet meet the target of 30 distinct qualifying public samples.
+| Domain | Measurement Records | Average Numeric Area (%) | Long-Number Occurrences |
+|---|---:|---:|---:|
+| Bank Statement | 1 | 3.5913 | 30 |
+| Electricity | 16 | 1.3009 | 6 |
+| Parcel Label | 1 | 1.1289 | 0 |
+| Railway | 3 | 0.8464 | 0 |
+| GST Invoice | 3 | 0.6165 | 1 |
+| Hospital | 2 | 0.0199 | 0 |
+
+### Recommended Domains for Initial Gole Testing
+
+Electricity bills: First priority, with six verified long-number occurrences across limited reviewed pages.
+
+GST invoices: Second priority, with financial identifiers and one verified long-number occurrence.
+
+Bank statements: Useful as a synthetic stress-test case. The 30 occurrences come from one synthetic statement whose source URL is unverified.
+
+
+These findings are preliminary. Numeric area measures visual space occupied by numbers, not actual reading difficulty or error rates. The sample is limited and does not meet the target of 30 distinct qualifying public samples.
 
 See the `docs/` folder for the ranking chart, CSV and recommendation report.
 
